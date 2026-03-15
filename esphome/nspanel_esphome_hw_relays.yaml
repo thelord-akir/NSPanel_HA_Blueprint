@@ -7,8 +7,8 @@
 
 ---
 substitutions:
-  GPIO_RELAY_1_PIN: 36
-  GPIO_RELAY_2_PIN: 39
+  GPIO_RELAY_1_PIN: 1
+  GPIO_RELAY_2_PIN: 3
   TAG_HW_DISPLAY: nspanel.hw.relays
 
 esphome:
