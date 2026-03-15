@@ -16,11 +16,11 @@ substitutions:
   buttons_color_off: ${COLOR_BLUE_INDIGO}
   buttons_bar_text_follow_color: false
   BOOT_STEP_HW_BUTTONS: '3'
-  #GPIO_BUTTON_LEFT_PIN:
-  #  number: 14
+  GPIO_BUTTON_LEFT_PIN:
+    number: 22
   #  inverted: true
-  #GPIO_BUTTON_RIGHT_PIN:
-  #  number: 27
+  GPIO_BUTTON_RIGHT_PIN:
+    number: 23
   #  inverted: true
   TAG_HW_BUTTONS: nspanel.hw.buttons
 
