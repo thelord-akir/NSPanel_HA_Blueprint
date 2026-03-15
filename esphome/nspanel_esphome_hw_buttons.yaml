@@ -28,7 +28,7 @@ binary_sensor:
   - name: Left Button  # LEFT BUTTON BELOW DISPLAY
     platform: gpio
     id: left_button
-    #pin: ${GPIO_BUTTON_LEFT_PIN}
+    pin: ${GPIO_BUTTON_LEFT_PIN}
     on_multi_click:
       - timing: &long_click-timing
           - ON for at least 0.8s
@@ -53,7 +53,7 @@ binary_sensor:
   - name: Right Button  # RIGHT BUTTON BELOW DISPLAY
     platform: gpio
     id: right_button
-    #pin: ${GPIO_BUTTON_RIGHT_PIN}
+    pin: ${GPIO_BUTTON_RIGHT_PIN}
     on_multi_click:
       - timing: *long_click-timing
         invalid_cooldown: ${invalid_cooldown}
