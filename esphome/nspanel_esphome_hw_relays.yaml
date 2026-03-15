@@ -7,8 +7,8 @@
 
 ---
 substitutions:
-  #GPIO_RELAY_1_PIN: 22
-  #GPIO_RELAY_2_PIN: 19
+  GPIO_RELAY_1_PIN: 36
+  GPIO_RELAY_2_PIN: 39
   TAG_HW_DISPLAY: nspanel.hw.relays
 
 esphome:
@@ -156,7 +156,7 @@ switch:
   - id: relay_1  # Physical switch 1
     name: Relay 1
     platform: gpio
-    #pin: ${GPIO_RELAY_1_PIN}
+    pin: ${GPIO_RELAY_1_PIN}
     restore_mode: RESTORE_DEFAULT_OFF
     on_state:
       then:
@@ -168,7 +168,7 @@ switch:
   - id: relay_2  # Physical switch 2
     name: Relay 2
     platform: gpio
-    #pin: ${GPIO_RELAY_2_PIN}
+    pin: ${GPIO_RELAY_2_PIN}
     restore_mode: RESTORE_DEFAULT_OFF
     on_state:
       then:
