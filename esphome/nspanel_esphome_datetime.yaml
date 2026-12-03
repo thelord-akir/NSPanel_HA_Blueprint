@@ -121,8 +121,6 @@ script:
           // Dynamische Zeitzonenanpassung deaktiviert
           refresh_datetime->execute();
 
-
-
   - id: !extend stop_all
     then:
       - lambda: |-
