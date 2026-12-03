@@ -129,7 +129,7 @@ script:
               id(mui_timezone).replace(start, (end - start) + 1, "UTC");
             }  // if valid brackets found
           }  // if formatting needed
-//          time_provider->set_timezone(id(mui_timezone).c_str());
+
           time_provider->call_setup();
           time_provider->dump_config();
           refresh_datetime->execute();
