@@ -118,9 +118,6 @@ script:
     mode: single
     then:
       - lambda: |-
-          if (id(mui_timezone).empty()) {
-            return;
-          }
           ESP_LOGI("${TAG_DATETIME}", "Setting timezone: %s", id(mui_timezone).c_str());
           const size_t start = id(mui_timezone).find('<');
           if (start != std::string::npos) {
