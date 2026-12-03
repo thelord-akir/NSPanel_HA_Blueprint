@@ -49,8 +49,8 @@ number:
       then:
         - logger.log: Temperature correction changed.
         - delay: 1s
-#        - lambda: temp_nspanel->publish_state(temp_nspanel->raw_state);
-        - temp_nspanel->publish_state(temp_nspanel->get_raw_state());
+        - lambda: |-
+            id(temp_nspanel).publish_state(id(temp_nspanel).get_raw_state());
 
 script:
   - id: !extend action_component_val
