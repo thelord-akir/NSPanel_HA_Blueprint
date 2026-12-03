@@ -133,6 +133,7 @@ script:
 time:  # Keeps time display updated
   - id: time_provider
     platform: homeassistant
+    timezone: Europe/Berlin
     on_time:
       - seconds: 0
         then:
